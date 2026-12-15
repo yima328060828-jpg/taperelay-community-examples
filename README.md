@@ -9,6 +9,7 @@ Open-source, runnable, reusable examples for [TapeRelay](https://taperelay.com).
 | [**notify-bot**](./notify-bot) | 盯住 X Layer 合约事件，推送端到端加密通知 / Watch X Layer events, push E2E-encrypted notices | ❌ 不需要，零成本 / No, free | 免费消息层、加密公钥、批准名单、SSE 实时推送 / free messaging layer, key publishing, sender allow-list, live push |
 | [**video-share**](./video-share) | 加密视频分享，打开链接边下边播、可拖动 / Encrypted video sharing that streams with seeking in any browser | ✅ 需要 / Yes | 分块加密、faststart、多节点上传、分享链接、`mountPlayer` / chunked encryption, faststart, multi-node upload, share links, `mountPlayer` |
 | [**pointer-status**](./pointer-status) | 地址不变、内容可更新的状态页，附网页 / Fixed-address, updatable status page with web viewer | ✅ 需要 / Yes | 签名指针、TapeStore 上传、链上持有人核对 / signed pointers, TapeStore upload, on-chain holder check |
+| [**comment-collector**](./comment-collector) | 钱包签名评论收集与审核队列 / Wallet-signed comment collection with moderation queue | ❌ 不需要，零成本 / No, free | 免费消息层、EIP-191 验签、去重、限流、黑名单 / free messaging layer, EIP-191 verify, dedup, rate limit, blocklist |
 
 三个示例都已在 TapeRelay 测试网络（X Layer 主网，2026-12-03）上实际跑通：加密通知收发、指针发布与更新、视频上传到 3 台节点并在浏览器里边下边播。
 
